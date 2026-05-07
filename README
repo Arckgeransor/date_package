@@ -1,0 +1,7 @@
+# date_package
+
+Gestor de fechas timestamp y longtime
+
+```bash
+npm install date_package
+```

@@ -1,0 +1,13 @@
+{
+  "name": "date_package",
+  "version": "1.0.0",
+  "description": "Gestor de fechas timestamp y longtime",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["date", "nodejs"],
+  "author": "German Arciniegas <germanarciniegassor@gmail.com>",
+  "license": "MIT",
+  "type": "commonjs"
+}
